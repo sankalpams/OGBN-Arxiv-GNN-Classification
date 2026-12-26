@@ -24,7 +24,7 @@ An end-to-end Deep Graph Representation Learning project performing large-scale 
 
 ## 🏛️ System Architecture
 
-```mermaid
+```
 flowchart TD
     A[Raw OGBN-Arxiv Dataset\n169,343 Nodes | 2,315,598 Edges] --> B[Data Preparation & Preprocessing\nGraph Symmetrization Ã = A + Aᵀ + I]
     B --> C[Temporal Partitioning\nTrain: ≤2017 | Valid: 2018 | Test: 2019-2020]
@@ -129,6 +129,19 @@ Open [http://localhost:8501](http://localhost:8501) in your browser to access:
 - **🏆 Model Evaluation:** Comparative scorecards and high-resolution 40-class confusion matrices.
 - **🔬 Node Classification Lookup:** Real-time paper prediction search engine by Node ID or topic with model agreement filters.
 - **🌌 Embeddings & Explainability:** Interactive 2D PCA linear projection and t-SNE manifold visualizations.
+
+---
+
+### 4. Build the Full Technical Report PDF
+
+Generate the publication-grade PDF technical report with embedded figures and tables:
+
+```bash
+python tmp_build_report.py
+# or
+python build_full_report_pdf.py
+```
+Output compiled at: [`report/CCS4354_Technical_Report.pdf`](report/CCS4354_Technical_Report.pdf).
 
 ---
 
